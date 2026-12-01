@@ -66,4 +66,17 @@ window.eventos = [
         nota: "No te confundas!",
         fecha: "2026-06-27"
     }
+    {
+        titulo: "Retiro de mujeres",
+        imagen: "./Imagenes/Eventos/RetiroMujeres2.jpeg",
+        detalles: [
+            "Se viene nuestra segunda, charlas enriquecedoras para nuestro espíritu y alma.",
+            "Agendá esta fecha: viernes 04 de Diciembre, 18:30 hs.",
+            "Costo $5000, para poder compartir algo rico.",
+            "Anotate con tu líder 😉"
+        ],
+        nota: "¡No podés faltar!",
+        fecha: "2026-12-4"
+    },
+
 ];
