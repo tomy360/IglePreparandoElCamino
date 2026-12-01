@@ -65,10 +65,10 @@ window.eventos = [
         ],
         nota: "No te confundas!",
         fecha: "2026-06-27"
-    }
+    },
     {
         titulo: "Retiro de mujeres",
-        imagen: "./Imagenes/Eventos/RetiroMujeres2.jpeg",
+        imagen: "./Imagenes/Eventos/RetiroMujeres2.png",
         detalles: [
             "Se viene nuestra segunda, charlas enriquecedoras para nuestro espíritu y alma.",
             "Agendá esta fecha: viernes 04 de Diciembre, 18:30 hs.",
@@ -77,6 +77,6 @@ window.eventos = [
         ],
         nota: "¡No podés faltar!",
         fecha: "2026-12-4"
-    },
+    }
 
 ];
